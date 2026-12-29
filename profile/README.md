@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/SwirlCFD/SwirlCFD-Core/master/docs/logo.svg" alt="The logo of SwirlCFD: a swirl drawn by the cells of a grid" width="140" align="right">
+
 # SwirlCFD
 
 SwirlCFD solves incompressible flow in 2D and 3D on structured grids, in Julia, with heat transfer,
