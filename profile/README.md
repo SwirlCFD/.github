@@ -5,22 +5,22 @@ turbulence and flows of two fluids. The project has three parts:
 
 | | |
 |---|---|
-| [SwirlCFD](https://github.com/SwirlCFD/SwirlCFD) | the solver, a Julia package, with its [documentation](https://swirlcfd.github.io/SwirlCFD/dev/) |
-| [SwirlCFD-app](https://github.com/SwirlCFD/SwirlCFD-app) | the app: the equations and the Julia script of a flow you pick, and a gallery of results, [in the browser](https://swirlcfd.github.io/SwirlCFD-app/) |
+| [SwirlCFD-Core](https://github.com/SwirlCFD/SwirlCFD-Core) | the solver, a Julia package, with its [documentation](https://swirlcfd.github.io/SwirlCFD-Core/dev/) |
+| [SwirlCFD-equations](https://github.com/SwirlCFD/SwirlCFD-equations) | the app: the equations and the Julia script of a flow you pick, and a gallery of results, [in the browser](https://swirlcfd.github.io/SwirlCFD-equations/) |
 | [SwirlCFD-Verification](https://github.com/SwirlCFD/SwirlCFD-Verification) | the evidence: orders of accuracy, and 23 flows against theory, experiments and other codes |
 
-To start, [try the app](https://swirlcfd.github.io/SwirlCFD-app/), or install the solver in Julia 1.10 or
+To start, [try the app](https://swirlcfd.github.io/SwirlCFD-equations/), or install the solver in Julia 1.10 or
 later:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/SwirlCFD/SwirlCFD")
+Pkg.add(url = "https://github.com/SwirlCFD/SwirlCFD-Core")
 
 using SwirlCFD
 s = simulate(LidDrivenCavity(Re = 1000.0), MAC2(64), RK3CN(); tol = 1e-6)
 ```
 
-The [user guide](https://github.com/SwirlCFD/SwirlCFD/blob/master/docs/pages/user_guide.md) goes on from there. Questions and
-bug reports are welcome as [issues of the solver](https://github.com/SwirlCFD/SwirlCFD/issues) or
-[of the app](https://github.com/SwirlCFD/SwirlCFD-app/issues). The solver and its
+The [user guide](https://github.com/SwirlCFD/SwirlCFD-Core/blob/master/docs/pages/user_guide.md) goes on from there. Questions and
+bug reports are welcome as [issues of the solver](https://github.com/SwirlCFD/SwirlCFD-Core/issues) or
+[of the app](https://github.com/SwirlCFD/SwirlCFD-equations/issues). The solver and its
 verification are under the MIT licence, the app under the GNU GPL, version 3.
